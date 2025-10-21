@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>نظام عيادة الأسنان</title>
+    <link rel="stylesheet" href="dntel.css">
+</head>
+<body>
+  <header>
+    <h1>نظام إدارة عيادة الأسنان</h1>
+    <nav>
+      <ul>
+        <li><a href="#">الرئيسية</a></li>
+        <li><a href="#">حجز موعد</a></li>
+        <li><a href="#">فتح ملف</a></li>
+        <li><a href="#">كشف أولي</a></li>
+        <li><a href="#">الجلسات</a></li>
+        <li><a href="#">الصور الطبية</a></li>
+        <li><a href="#">تسجيل الخروج</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="dashboard">
+      <h2>مرحبا بك، دكتور/إداري/استقبال/مدير</h2>
+      <div class="cards">
+        <div class="card">📅 حجز موعد</div>
+        <div class="card">📂 فتح ملف مريض</div>
+        <div class="card">🩺 كشف أولي</div>
+        <div class="card">🗓️ تحديد جلسات</div>
+        <div class="card">📎 رفع صور</div>
+        <div class="card">📤 إرسال الفاتورة</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+  </footer>
+
+Message Copilot
+<!-- appointment.html -->
+<h2>📅 حجز موعد جديد</h2>
+<form>
+  <label>اسم المريض</label>
+  <input type="text" name="patient_name" required>
+
+  <label>رقم الجوال</label>
+  <input type="tel" name="phone" required>
+
+  <label>تاريخ الموعد</label>
+  <input type="date" name="date" required>
+
+  <label>الوقت</label>
+  <input type="time" name="time" required>
+
+  <label>الطبيب المعالج</label>
+  <select name="doctor">
+    <option>د. أحمد</option>
+    <option>د. سارة</option>
+  </select>
+
+  <button type="submit">تأكيد الحجز</button>
+</form>
+<!-- patient-file.html -->
+<h2>📂 فتح ملف مريض جديد</h2>
+<form>
+  <label>الاسم الكامل</label>
+  <input type="text" name="name" required>
+
+  <label>رقم الهوية</label>
+  <input type="text" name="id" required>
+
+  <label>رقم الجوال</label>
+  <input type="tel" name="phone" required>
+
+  <label>البريد الإلكتروني</label>
+  <input type="email" name="email">
+
+  <label>تاريخ الميلاد</label>
+  <input type="date" name="dob">
+
+  <label>ملاحظات طبية</label>
+  <textarea name="notes"></textarea>
+
+  <button type="submit">فتح الملف</button>
+</form>
+<!-- upload-images.html -->
+<h2>📎 رفع صور الحالة الطبية</h2>
+<form enctype="multipart/form-data">
+  <label>اختر صورة الأشعة أو الحالة</label>
+  <input type="file" name="medical_image" accept="image/*" required>
+
+  <label>ملاحظات الطبيب</label>
+  <textarea name="doctor_notes"></textarea>
+
+  <button type="submit">رفع الصورة</button>
+</form>
+
+  <header>
+    <h1>🩺 لوحة الكشف الأولي</h1>
+  </header>
+
+  <main>
+    <form>
+      <label>اسم المريض</label>
+      <input type="text" name="patient_name" required>
+
+      <label>رقم الملف</label>
+      <input type="text" name="file_number" required>
+
+      <label>تاريخ الكشف</label>
+      <input type="date" name="check_date" required>
+
+      <label>ملاحظات الطبيب</label>
+      <textarea name="doctor_notes" rows="5" placeholder="أدخل تفاصيل الحالة..."></textarea>
+
+      <label>رفع صور الحالة (أشعة، صور فموية)</label>
+      <input type="file" name="medical_images" accept="image/*" multiple>
+
+      <label>عدد الجلسات العلاجية المقترحة</label>
+      <input type="number" name="sessions" min="1" max="10">
+
+      <button type="submit">حفظ الكشف</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>عيادة الأسنان © 2025</p>
+  </footer>
+<!-- sessions.html -->
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تحديد الجلسات العلاجية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🗓️ تحديد الجلسات العلاجية</h1>
+  </header>
+
+  <main>
+    <form>
+      <label>اسم المريض</label>
+      <input type="text" name="patient_name" required>
+
+      <label>رقم الملف</label>
+      <input type="text" name="file_number" required>
+
+      <label>عدد الجلسات المقترحة</label>
+      <input type="number" name="session_count" min="1" max="10" required>
+
+      <label>تاريخ أول جلسة</label>
+      <input type="date" name="first_session_date" required>
+
+      <label>تكرار الجلسات</label>
+      <select name="frequency">
+        <option value="weekly">أسبوعيًا</option>
+        <option value="biweekly">كل أسبوعين</option>
+        <option value="monthly">شهريًا</option>
+      </select>
+
+      <label>ملاحظات إضافية</label>
+      <textarea name="notes" rows="4" placeholder="تفاصيل العلاج أو تعليمات خاصة..."></textarea>
+
+      <button type="submit">حفظ الجلسات</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>عيادة الأسنان © 2025</p>
+  </footer>
+<!-- medical-images.html -->
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>رفع الصور الطبية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📎 رفع الصور الطبية للمريض</h1>
+  </header>
+
+  <main>
+    <form enctype="multipart/form-data">
+      <label>اسم المريض</label>
+      <input type="text" name="patient_name" required>
+
+      <label>رقم الملف الطبي</label>
+      <input type="text" name="file_number" required>
+
+      <label>نوع الصورة</label>
+      <select name="image_type">
+        <option>أشعة بانورامية</option>
+        <option>أشعة ثلاثية الأبعاد</option>
+        <option>صور فموية</option>
+        <option>أخرى</option>
+      </select>
+
+      <label>رفع الصورة</label>
+      <input type="file" name="medical_image" accept="image/*" required>
+
+      <label>ملاحظات الطبيب</label>
+      <textarea name="notes" rows="4" placeholder="تفاصيل الصورة أو الحالة..."></textarea>
+
+      <button type="submit">رفع الصورة</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>عيادة الأسنان © 2025</p>
+  </footer>
+<h2>📊 لوحة الحسابات</h2>
+<form>
+  <label>اسم المريض</label>
+  <input type="text" name="patient_name">
+
+  <label>رقم الفاتورة</label>
+  <input type="text" name="invoice_number">
+
+  <label>المبلغ</label>
+  <input type="number" name="amount">
+
+  <label>طريقة الدفع</label>
+  <select name="payment_method">
+    <option>نقدًا</option>
+    <option>بطاقة</option>
+    <option>تحويل بنكي</option>
+  </select>
+
+  <label>حالة الدفع</label>
+  <select name="status">
+    <option>مدفوع</option>
+    <option>غير مدفوع</option>
+  </select>
+
+  <button type="submit">حفظ الفاتورة</button>
+</form>
+<!-- financial-report.html -->
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>التقارير المالية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📊 التقارير المالية للعيادة</h1>
+  </header>
+
+  <main>
+    <section class="summary">
+      <div class="box green">
+        <h3>إجمالي الإيرادات</h3>
+        <p>120,000 ريال</p>
+      </div>
+      <div class="box red">
+        <h3>إجمالي المصروفات</h3>
+        <p>45,000 ريال</p>
+      </div>
+      <div class="box blue">
+        <h3>صافي الربح</h3>
+        <p>75,000 ريال</p>
+      </div>
+    </section>
+
+    <section class="table-section">
+      <h2>📅 تفاصيل الفواتير</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>رقم الفاتورة</th>
+            <th>اسم المريض</th>
+            <th>التاريخ</th>
+            <th>المبلغ</th>
+            <th>الحالة</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>INV-001</td>
+            <td>محمد علي</td>
+            <td>20/10/2025</td>
+            <td>350 ريال</td>
+            <td>مدفوع</td>
+          </tr>
+          <tr>
+            <td>INV-002</td>
+            <td>سارة أحمد</td>
+            <td>21/10/2025</td>
+            <td>500 ريال</td>
+            <td>غير مدفوع</td>
+          </tr>
+          <!-- المزيد من الصفوف -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+  </footer>
+<div class="export-buttons">
+  <button onclick="exportToPDF()">📄 تصدير إلى PDF</button>
+  <button onclick="sendToWhatsApp()">📲 إرسال عبر WhatsApp</button>
+</div>
+    <p>عيادة الأسنان © 2025</p>
+
+
+
+
+
+</body>
+</html>
